@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "source_file": "sample_paper.docx",
+    "author": "Dr. Sarah Chen",
+    "initials": "SC",
+    "date": "2026-03-15T16:20:00Z"
+  },
+  "rebuttals": [
+    {
+      "para_id": "21B00001",
+      "comment_id": "0",
+      "reviewer": "Reviewer #1",
+      "reply": "Thank you for pointing this out. We have updated Section 1 to explicitly state the O(N log N) block-sparse linear attention bound and proved it in Appendix A.",
+      "resolved": true,
+      "replace_text": {
+        "old": "sparse attention",
+        "new": "O(N log N) block-sparse attention"
+      },
+      "highlight_phrase": "O(N log N) block-sparse attention"
+    },
+    {
+      "para_id": "21B00002",
+      "comment_id": "1",
+      "reviewer": "Reviewer #1",
+      "reply": "Clarified! We revised the prose preceding the cross-reference to explicitly specify the two-stage block routing topology while keeping the native Word REF field intact.",
+      "resolved": true,
+      "replace_text": {
+        "old": "The token routing topology is shown in ",
+        "new": "The two-stage block routing topology is illustrated in "
+      },
+      "highlight_phrase": "two-stage block routing topology is illustrated in Figure 2"
+    },
+    {
+      "para_id": "21B00003",
+      "comment_id": "2",
+      "reviewer": "Advisor (Prof. Lin)",
+      "reply": "已按建议补充 128K context window 定量指标，并将高亮范围精确对齐至修订后的完整术语短语。",
+      "resolved": true,
+      "replace_text": {
+        "old": "上下文窗口",
+        "new": "128K 上下文窗口 (128K context window)"
+      },
+      "highlight_phrase": "128K 上下文窗口 (128K context window)"
+    },
+    {
+      "para_id": "21B00004",
+      "comment_id": "3",
+      "reviewer": "Reviewer #2",
+      "reply": "Great suggestion! Preliminary 128K zero-warmup runs already converge within 1.2% perplexity.\nWe are currently running the full 256K genomics benchmark cluster job and are keeping this thread marked Open until Table 4 is finalized for the camera-ready version.",
+      "resolved": false,
+      "replace_text": null,
+      "highlight_phrase": "sliding-window warmup"
+    }
+  ]
+}

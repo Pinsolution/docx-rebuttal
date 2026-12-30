@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" role="img" aria-label="docx-rebuttal comparison against python-docx and naive AI edits">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="badHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#450A0A"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+    <linearGradient id="goodHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="letterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="940" height="500" rx="16" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="938" height="498" rx="15" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Title Banner -->
+  <g transform="translate(32, 22)">
+    <rect x="0" y="2" width="132" height="26" rx="13" fill="#065F46" stroke="#10B981" stroke-width="1"/>
+    <text x="66" y="19" text-anchor="middle" fill="#A7F3D0" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="700">ZERO-DEP OOXML</text>
+    <text x="146" y="21" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="800">docx-rebuttal</text>
+    <text x="296" y="21" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500">Lossless Word &amp; WPS Threaded Replies, Phrase Highlights &amp; Rebuttal Letters</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT CARD: python-docx / Naive AI Edit (Destructive)                  -->
+  <!-- ===================================================================== -->
+  <g transform="translate(26, 66)" filter="url(#cardShadow)">
+    <rect width="430" height="410" rx="12" fill="#18181B" stroke="#7F1D1D" stroke-width="1.5"/>
+    <path d="M 0 12 Q 0 0 12 0 L 418 0 Q 430 0 430 12 L 430 46 L 0 46 Z" fill="url(#badHeader)"/>
+
+    <!-- Header Title -->
+    <circle cx="24" cy="23" r="10" fill="#EF4444"/>
+    <text x="24" y="27" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'Segoe UI', sans-serif" font-size="12" font-weight="800">✕</text>
+    <text x="44" y="28" fill="#FEE2E2" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">python-docx / Naive AI XML Rebuild</text>
+
+    <!-- Word Repair Warning Banner -->
+    <rect x="16" y="58" width="398" height="32" rx="6" fill="#450A0A" stroke="#DC2626" stroke-width="1"/>
+    <text x="28" y="78" fill="#FCA5A5" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11.5" font-weight="600">⚠ Word Error: Unreadable content / Unbound mc:Ignorable</text>
+
+    <!-- Mock Broken Manuscript Area -->
+    <rect x="16" y="100" width="398" height="104" rx="8" fill="#27272A" stroke="#3F3F46" stroke-width="1"/>
+    <text x="28" y="120" fill="#A1A1AA" font-family="Inter, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">MANUSCRIPT BODY (word/document.xml)</text>
+
+    <text x="28" y="144" fill="#E4E4E7" font-family="Georgia, 'Times New Roman', serif" font-size="12.5">Our proposed</text>
+    <!-- Collapsed Empty Caret Anchor -->
+    <rect x="108" y="130" width="6" height="18" fill="#EF4444"/>
+    <text x="120" y="144" fill="#E4E4E7" font-family="Georgia, 'Times New Roman', serif" font-size="12.5">O(N log N) attention reduces VRAM.</text>
+    <text x="28" y="165" fill="#F87171" font-family="Consolas, monospace" font-size="10.5">↑ Anchor collapsed to empty 0-char caret | (phrase highlight lost)</text>
+    <text x="28" y="186" fill="#FCA5A5" font-family="Consolas, monospace" font-size="10.5">↑ Cross-ref broken: Error! Reference source not found.</text>
+
+    <!-- Mock Broken Comment Pane -->
+    <rect x="16" y="216" width="398" height="134" rx="8" fill="#1F1F23" stroke="#52525B" stroke-width="1"/>
+    <text x="28" y="236" fill="#A1A1AA" font-family="Inter, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">BROKEN MARGIN COMMENTS</text>
+
+    <!-- Wiped Avatar & Unthreaded Comment 1 -->
+    <circle cx="38" cy="260" r="11" fill="#3F3F46" stroke="#EF4444" stroke-width="1" stroke-dasharray="2,2"/>
+    <text x="38" y="264" text-anchor="middle" fill="#F87171" font-family="Consolas, monospace" font-size="11" font-weight="700">?</text>
+    <text x="56" y="257" fill="#E4E4E7" font-family="Inter, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Reviewer #1</text>
+    <rect x="286" y="245" width="114" height="18" rx="4" fill="#3F1D1D"/>
+    <text x="343" y="258" text-anchor="middle" fill="#FCA5A5" font-family="Inter, 'Segoe UI', sans-serif" font-size="10" font-weight="600">people.xml wiped</text>
+    <text x="56" y="274" fill="#A1A1AA" font-family="Inter, 'Segoe UI', sans-serif" font-size="11">State exact asymptotic complexity bound.</text>
+
+    <!-- Flat Unthreaded Comment 2 (Not nested!) -->
+    <line x1="28" y1="287" x2="400" y2="287" stroke="#3F3F46" stroke-width="1"/>
+    <circle cx="38" cy="309" r="11" fill="#3F3F46"/>
+    <text x="38" y="313" text-anchor="middle" fill="#D4D4D8" font-family="Consolas, monospace" font-size="10">AU</text>
+    <text x="56" y="306" fill="#FCA5A5" font-family="Inter, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Flat Separate Comment (Unthreaded!)</text>
+    <text x="56" y="323" fill="#A1A1AA" font-family="Inter, 'Segoe UI', sans-serif" font-size="11">commentsExtended.xml &amp; Resolved (已解决) state lost</text>
+    <text x="56" y="340" fill="#F87171" font-family="Consolas, monospace" font-size="10">WPS off-by-one marker shift when piled at p[0]</text>
+
+    <!-- Bottom Pain Footer -->
+    <rect x="16" y="362" width="398" height="34" rx="7" fill="#2D1215" stroke="#7F1D1D" stroke-width="1"/>
+    <text x="215" y="383" text-anchor="middle" fill="#FECACA" font-family="Inter, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">✕ Manual copy-paste to keep Response Letter in sync</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT CARD: docx-rebuttal (Lossless Surgical OOXML)                   -->
+  <!-- ===================================================================== -->
+  <g transform="translate(484, 66)" filter="url(#cardShadow)">
+    <rect width="430" height="410" rx="12" fill="#0F1F1C" stroke="#059669" stroke-width="1.5"/>
+    <path d="M 0 12 Q 0 0 12 0 L 418 0 Q 430 0 430 12 L 430 46 L 0 46 Z" fill="url(#goodHeader)"/>
+
+    <!-- Header Title -->
+    <circle cx="24" cy="23" r="10" fill="#10B981"/>
+    <text x="24" y="27" text-anchor="middle" fill="#022C22" font-family="Inter, 'Segoe UI', sans-serif" font-size="12" font-weight="900">✓</text>
+    <text x="44" y="28" fill="#ECFDF5" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700">docx-rebuttal apply &amp; letter (Lossless)</text>
+
+    <!-- Clean Manuscript Area with Precision Phrase Highlight -->
+    <rect x="16" y="58" width="398" height="106" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-width="1.2"/>
+    <text x="28" y="77" fill="#475569" font-family="Inter, 'Segoe UI', sans-serif" font-size="10" font-weight="700" letter-spacing="0.6">WORD / WPS MANUSCRIPT (PRECISION RUN-SPLITTING)</text>
+
+    <!-- Highlighted Phrase Box -->
+    <rect x="105" y="87" width="218" height="21" rx="3" fill="#FEF08A" stroke="#F59E0B" stroke-width="1"/>
+    <text x="28" y="102" fill="#1E293B" font-family="Georgia, 'Times New Roman', serif" font-size="12.2">Our proposed</text>
+    <text x="111" y="102" fill="#0F172A" font-family="Georgia, 'Times New Roman', serif" font-size="12.2" font-weight="700">O(N log N) block-sparse attention</text>
+    <text x="328" y="102" fill="#1E293B" font-family="Georgia, 'Times New Roman', serif" font-size="12.2">reduces</text>
+
+    <text x="28" y="124" fill="#1E293B" font-family="Georgia, 'Times New Roman', serif" font-size="12.2">peak VRAM, as illustrated in</text>
+    <rect x="188" y="110" width="58" height="18" rx="3" fill="#DBEAFE" stroke="#3B82F6" stroke-width="0.8"/>
+    <text x="217" y="123" text-anchor="middle" fill="#1D4ED8" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="700">Figure 2</text>
+    <text x="252" y="124" fill="#059669" font-family="Consolas, monospace" font-size="10.5" font-weight="700">← REF field safe!</text>
+
+    <text x="28" y="149" fill="#047857" font-family="Consolas, monospace" font-size="10.5" font-weight="600">✓ Exact &lt;w:r&gt; split (&lt;w:rPr&gt; preserved) • 0 Word repair warnings</text>
+
+    <!-- Native Threaded Margin Bubble -->
+    <rect x="16" y="176" width="398" height="174" rx="8" fill="#F8FAFC" stroke="#10B981" stroke-width="1.2"/>
+
+    <!-- Parent Reviewer Comment + Resolved Badge -->
+    <circle cx="38" cy="200" r="12" fill="#2563EB"/>
+    <text x="38" y="204" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700">R1</text>
+    <text x="57" y="198" fill="#0F172A" font-family="Inter, 'Segoe UI', sans-serif" font-size="12" font-weight="700">Reviewer #1</text>
+    <text x="135" y="198" fill="#64748B" font-family="Consolas, monospace" font-size="10">paraId=21B00001</text>
+
+    <!-- Green Resolved Pill -->
+    <rect x="272" y="185" width="130" height="22" rx="11" fill="#DCFCE7" stroke="#16A34A" stroke-width="1"/>
+    <text x="337" y="200" text-anchor="middle" fill="#15803D" font-family="Inter, 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="700">✓ Resolved (已解决)</text>
+
+    <text x="57" y="218" fill="#334155" font-family="Inter, 'Segoe UI', sans-serif" font-size="11.5">Please state the exact asymptotic complexity bound here.</text>
+    <text x="57" y="234" fill="#64748B" font-family="Consolas, monospace" font-size="9.8">people.xml avatar intact • w15:done="1"</text>
+
+    <!-- Threaded Reply Connector & Indented Card -->
+    <path d="M 38 216 L 38 278 L 54 278" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <rect x="56" y="246" width="344" height="92" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+
+    <circle cx="75" cy="268" r="11" fill="#059669"/>
+    <text x="75" y="272" text-anchor="middle" fill="#FFFFFF" font-family="Inter, 'Segoe UI', sans-serif" font-size="10" font-weight="700">SC</text>
+    <text x="93" y="266" fill="#064E3B" font-family="Inter, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Dr. Sarah Chen</text>
+    <text x="190" y="266" fill="#047857" font-family="Consolas, monospace" font-size="9.8">w15:paraIdParent="21B00001"</text>
+
+    <text x="93" y="286" fill="#065F46" font-family="Inter, 'Segoe UI', sans-serif" font-size="11.2">Thank you! Updated Section 1 to state the O(N log N)</text>
+    <text x="93" y="303" fill="#065F46" font-family="Inter, 'Segoe UI', sans-serif" font-size="11.2">block-sparse bound and proved it in Appendix A.</text>
+    <text x="93" y="324" fill="#059669" font-family="Consolas, monospace" font-size="9.8" font-weight="600">Idempotent re-apply: updates in-place (0 duplicates)</text>
+
+    <!-- Bottom Auto Response Letter Banner -->
+    <rect x="16" y="362" width="398" height="34" rx="7" fill="url(#letterGrad)" stroke="#34D399" stroke-width="1"/>
+    <text x="215" y="383" text-anchor="middle" fill="#ECFDF5" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11.3" font-weight="700">★ Auto-compiles response_letter.md &amp; .tex from .docx!</text>
+  </g>
+</svg>

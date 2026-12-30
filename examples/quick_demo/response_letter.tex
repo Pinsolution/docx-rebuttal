@@ -1,0 +1,90 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{soul}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\definecolor{hlamber}{HTML}{FEF08A}
+\definecolor{resolvedgreen}{HTML}{15803D}
+\definecolor{pendingamber}{HTML}{B45309}
+\sethlcolor{hlamber}
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+
+\title{Point-by-Point Response to Reviewers}
+\date{\today}
+\begin{document}
+\maketitle
+
+\noindent
+\textbf{Manuscript ID:} \texttt{ICML-2026-4812} \\
+\textbf{Source Manuscript:} \texttt{sample\_paper\_revised.docx} \\
+\textbf{Summary:} 4 Reviewer Comment(s) --- \textcolor{resolvedgreen}{\textbf{3 Resolved}} / \textcolor{pendingamber}{\textbf{1 Open}}
+
+\vspace{0.75em}
+We sincerely thank the editor and reviewers for their constructive comments and suggestions. Below we provide a point-by-point response to each comment, together with the exact revised manuscript excerpts highlighted in yellow.
+\hrulefill
+
+\section*{Responses to Reviewer \#1}
+
+\subsection*{Comment 1.1 \textcolor{resolvedgreen}{[Resolved $\checkmark$]}}
+\begin{quote}
+\textit{Please state the exact asymptotic complexity bound here instead of calling it generic sparse attention.}
+\end{quote}
+\textbf{Author Response (Dr. Sarah Chen):}\\
+Thank you for pointing this out. We have updated Section 1 to explicitly state the O(N log N) block-sparse linear attention bound and proved it in Appendix A.
+
+\textbf{Revised Manuscript Excerpt:}
+\begin{quote}
+1. Methodology: Our proposed \hl{O(N log N) block-sparse attention} reduces peak memory consumption on 128K-token sequences while maintaining high recall.
+\end{quote}
+\hrulefill
+
+\subsection*{Comment 1.2 \textcolor{resolvedgreen}{[Resolved $\checkmark$]}}
+\begin{quote}
+\textit{Clarify that Figure 2 depicts the two-stage block routing topology rather than a generic flow diagram.}
+\end{quote}
+\textbf{Author Response (Dr. Sarah Chen):}\\
+Clarified! We revised the prose preceding the cross-reference to explicitly specify the two-stage block routing topology while keeping the native Word REF field intact.
+
+\textbf{Revised Manuscript Excerpt:}
+\begin{quote}
+2. Routing Architecture: The \hl{two-stage block routing topology is illustrated in Figure 2} alongside kernel latency benchmarks.
+\end{quote}
+\hrulefill
+
+\section*{Responses to Advisor (Prof. Lin)}
+
+\subsection*{Comment 2.1 \textcolor{resolvedgreen}{[Resolved $\checkmark$]}}
+\begin{quote}
+\textit{建议补充具体窗口长度（128K context window），并将批注高亮锚定到完整修订短语上。}
+\end{quote}
+\textbf{Author Response (Dr. Sarah Chen):}\\
+已按建议补充 128K context window 定量指标，并将高亮范围精确对齐至修订后的完整术语短语。
+
+\textbf{Revised Manuscript Excerpt:}
+\begin{quote}
+3. Multilingual Evaluation: 实验结果表明，该模块在长文档\hl{128K 上下文窗口 (128K context window)}扩展场景下显著降低了显存开销。
+\end{quote}
+\hrulefill
+
+\section*{Responses to Reviewer \#2}
+
+\subsection*{Comment 3.1 \textcolor{pendingamber}{[Open $\circ$]}}
+\begin{quote}
+\textit{Could you also evaluate zero-warmup convergence on 256K-token genomics sequences in the camera-ready version?}
+\end{quote}
+\textbf{Author Response (Dr. Sarah Chen):}\\
+Great suggestion! Preliminary 128K zero-warmup runs already converge within 1.2\% perplexity.
+
+We are currently running the full 256K genomics benchmark cluster job and are keeping this thread marked Open until Table 4 is finalized for the camera-ready version.
+
+\textbf{Revised Manuscript Excerpt:}
+\begin{quote}
+4. Ablation Study: Across five scientific benchmarks, \hl{sliding-window warmup} stabilizes early gradient norms.
+\end{quote}
+\hrulefill
+
+\end{document}
